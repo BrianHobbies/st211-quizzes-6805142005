@@ -1,0 +1,3 @@
+class Roman:
+    def convert(self, numeral):
+        ...
