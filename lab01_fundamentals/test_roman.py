@@ -152,6 +152,11 @@ def test_invalid_input_raises_value_error(numeral):
         convert(numeral)
 
 
+@pytest.mark.parametrize("numeral, expected", [("LVIII", 58), ("MCMXCIV", 1994)])
+def test_larger_examples(numeral, expected):
+    assert convert(numeral) == expected
+
+
 def test_non_string_input_raises_type_error():
     with pytest.raises(TypeError):
         convert(42)
