@@ -1,0 +1,14 @@
+[run]
+branch = True
+source = .
+omit =
+    */venv/*
+    */.venv/*
+    */test_*.py
+
+[report]
+fail_under = 80
+show_missing = True
+
+[html]
+directory = htmlcov
