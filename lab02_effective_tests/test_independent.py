@@ -1,11 +1,11 @@
 from bank import BankAccount
 
-def test_depoist_indenpendent():
+def test_deposit_independent():
     account = BankAccount(100)
     account.deposit(50)
-    assert account.balance == 150 
+    assert account.balance == 150
 
-def test_withdraw_indenpendent():
+def test_withdraw_independent():
     account = BankAccount(100)
     account.withdraw(50)
     assert account.balance == 50
