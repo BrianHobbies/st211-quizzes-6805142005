@@ -16,3 +16,4 @@
 | `lab04_groupWork` | Lab04 Group Project |  |
   `st211-midterm` | Midterm GroupProject |  |
 
+## Run all test files with 'python test_run-everything.py' 
