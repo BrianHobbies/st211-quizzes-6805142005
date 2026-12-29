@@ -1,4 +1,3 @@
-"""Run each lab and exercise folder in its own process (some labs reuse module names such as bank.py)."""
 import subprocess
 import sys
 from pathlib import Path
