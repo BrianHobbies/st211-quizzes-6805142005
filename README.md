@@ -13,5 +13,6 @@
 | `lab06_mocking` | Mock, patch, side_effect, call checks | `test_patching`, `test_verify_calls`, `test_side_effects` |
 | `lab07_coverage` | Line and branch coverage | `test_shipping`, `test_access`, `test_utils` |
 | `exercises_numfinder` | Smallest and largest number | `test_numfinder` |
-
+| `lab04_groupWork` | Lab04 Group Project |  |
+  `st211-midterm` | Midterm GroupProject |  |
 
